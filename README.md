@@ -5,6 +5,9 @@ A full-stack e-commerce web app for houseplants, pots and tools. Customers can b
 **Live demo:** https://fernwick-store.onrender.com/
 *(Hosted on a free tier. The first load can take up to a minute while the server wakes up.)*
 
+![Store page](screenshots/store.png)
+![Cart](screenshots/cart.png)
+
 ## Features
 
 - **Catalogue:** 16 products with ratings, light and watering needs, and pet-safety info
@@ -41,7 +44,7 @@ The browser only sends product IDs, quantities and a coupon code. The server loo
 Requires [Node.js](https://nodejs.org) (LTS).
 
 ```bash
-git clone https://github.com/anshul8743/fernwick-store.git
+git clone https://github.com/YOUR-USERNAME/fernwick-store.git
 cd fernwick-store
 npm install
 npm start
