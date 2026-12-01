@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fernwick: houseplants and pots</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="/">Fernwick</a>
+    <div class="actions">
+      <button id="saved-btn" class="ghost" aria-pressed="false">Saved <span id="wish-count">0</span></button>
+      <button id="open-cart" class="cart-btn">Cart <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Plants that survive your schedule.</h1>
+      <p>Hardy houseplants, pots and tools. Free shipping over ₹999, and code FERN10 takes 10% off your first order.</p>
+    </section>
+
+    <section class="shop">
+      <div class="controls">
+        <div id="filters" class="filters" role="group" aria-label="Filter by category"></div>
+        <div class="tools">
+          <label class="check"><input type="checkbox" id="pet"> Pet safe</label>
+          <select id="sort" aria-label="Sort products">
+            <option value="">Featured</option>
+            <option value="rating">Top rated</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="name">Name</option>
+          </select>
+          <input id="search" type="search" placeholder="Search plants" aria-label="Search products">
+        </div>
+      </div>
+      <p id="count" class="count"></p>
+      <div id="grid" class="grid"></div>
+    </section>
+  </main>
+
+  <dialog id="modal"></dialog>
+
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button id="close-cart" aria-label="Close cart">Close</button>
+    </div>
+    <div id="cart-items"></div>
+    <div class="drawer-foot">
+      <div class="coupon">
+        <input id="coupon" placeholder="Coupon code" aria-label="Coupon code">
+        <button id="apply" type="button" class="ghost">Apply</button>
+      </div>
+      <div id="summary" class="summary"></div>
+      <form id="checkout">
+        <input name="name" placeholder="Full name" required autocomplete="name">
+        <input name="email" type="email" placeholder="Email" required autocomplete="email">
+        <textarea name="address" placeholder="Delivery address" rows="2" required autocomplete="street-address"></textarea>
+        <button type="submit" class="primary">Place order</button>
+      </form>
+      <p id="message" role="status"></p>
+    </div>
+  </aside>
+  <div id="backdrop" class="backdrop"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
